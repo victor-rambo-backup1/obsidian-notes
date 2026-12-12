@@ -8,5 +8,17 @@
  - Ver quantidade de exercício ótima
  - Como deixar o tempo de faculdade mais produtivo?
 
+
+TDS - Test Driven Study
+
+Autor: Eu
+
+#### Parte 1: Passada Inicial
+
+1 - Criar um documento no drive para cada prova
+2 - Cada counteúdo vira um header com bulletpoints
+
+Part
+
 [[Prompt Microobjetivos]]
 
