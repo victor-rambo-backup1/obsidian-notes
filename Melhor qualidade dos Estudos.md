@@ -1,6 +1,5 @@
 
 # TDS - Test Driven Study
-Autor: Eu
 
 #### Parte 1: Antes do Exércicios
 
