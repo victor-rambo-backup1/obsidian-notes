@@ -11,6 +11,7 @@
 - Me tornar sociavel no linkeding
 - Falar no sobre do linkedin se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
 - Entrar em contato com recrutadores da área 
+- Tirar notificações inuteis do linkedin
 
 
 # Projetos
@@ -43,14 +44,8 @@
 - Montar varios curriculos para cada área
 - Fazer um sistema de candidaturas, deixar rastreável, ver oq deu certo e oq não deu certo
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
-
-
-- Participar de comunidades técnicas
 - Botar currículo em inglês
 
-
-
-# Rota 2: Estágio
 
 
 # Rota 3: Freelance
