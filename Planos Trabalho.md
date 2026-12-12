@@ -12,7 +12,7 @@ Como omitir generalidade e fingir especifidade?
 - Fazer github e portifólio mais em formato de pitch
 - Logs estruturados, métricas, rastreamento 
 - Benchmarks reproduzíveis
-- Explicação porque foi escolhido determinadas 
+- Explicação porque foi escolhido determinadas tecnologias
 - Alguma forma de conseguir certificado de inglês gratuito
 - Um portífolio pessoal seria bom, duvido que os recrutadores do RH olhem o github
 - Botar curriculo no github no linkeding na opção de vagas/preferencia
@@ -26,8 +26,6 @@ Como omitir generalidade e fingir especifidade?
 - Fazer um sistema de candidaturas, deixar rastreável, ver oq deu certo e oq não deu certo
 - Me preparar tecnicamente para entrevistas de determinada aárea 
 - Falar no sobre do linkeding se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
-- Atualizar linkeding com novos projetos
-- Melhorar sobre mim do linkeding
 - Melhorar qualidade dos projetos, implementar CI/CD, documentação
 - Fazer site de portifólio 
 - Atualizar currículo lattes com eventos, bolsas e programas
