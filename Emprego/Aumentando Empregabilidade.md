@@ -9,6 +9,8 @@
 - Deixar experiencias mais relacionados a área no geral, tp não so fastapi mas programou api com fastApi
 - Fazer algum post tecnico com ia
 - Me tornar sociavel no linkeding
+- Falar no sobre do linkedin se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
+- Entrar em contato com recrutadores da área 
 
 
 # Projetos
@@ -22,33 +24,30 @@
 - Implementar CI/CD
 - Registrar ADRs
 - Fazer demonstrações com gifs e videos
+- **Conseguir usuários reais para pelo menos um projeto.** Uma aplicação em uso demonstra manutenção, requisitos e feedback.
+- Aprender e usar docker
+
 
 ### Entrevista
 - Preparar histórias tecnicas reais - bugs complexos, decisões difíceis, conflitos, otimizações e aprendizados.
 - Definir o mínimo da remuneração
+- Me preparar tecnicamente para entrevistas de determinada área 
+- Ensaiar uma apresentação proficional curta, story telling
 
 
 ### Currículo 
-
-
-
-- Fazer github e portifólio mais em formato de pitch
 - Alguma forma de conseguir certificado de inglês gratuito
 - Contribuir em projetos open source
 - Se inscrever em bancos de talentos e processos seletivos de empresas
 - Fazer lista de empresas boas
 - Montar varios curriculos para cada área
 - Fazer um sistema de candidaturas, deixar rastreável, ver oq deu certo e oq não deu certo
-- Me preparar tecnicamente para entrevistas de determinada aárea 
-- Falar no sobre do linkeding se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
-- Atualizar currículo lattes com eventos, bolsas e programas
-- Entrar em contato com recrutadores da área 
-- **Participar de comunidades técnicas**
-- Ensaiar uma apresentação proficional curta, story telling
-- Aprender e usar docker
-- Botar currículo em inglês
-- **Conseguir usuários reais para pelo menos um projeto.** Uma aplicação em uso demonstra manutenção, requisitos e feedback.
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
+
+
+- Participar de comunidades técnicas
+- Botar currículo em inglês
+
 
 
 # Rota 2: Estágio
