@@ -1,12 +1,14 @@
 
 ### Pagina Portifólio Pessoal
-
+- Fazer varios subpáginas de portifolio que parecem o meu portiofilio oficial
+- Fazer portifólio em inglês e português
+- Comprar domínio próprio com meu nome
 
 
 Ser aceito numa vaga é contar uma história coesa, queremos demonstrar especialidade e não generalidade.
 
 Como omitir generalidade e fingir especifidade?
-- Fazer varios subpáginas de portifolio que parecem o meu portiofilio oficial
+
 - Deixar experiencias mais relacionados a área no geral, tp não so fastapi mas programou api com fastApi
 - Dar cara aos projetos, fazer um front, deixar mais visual
 - Fazer documentação de tudo 
@@ -17,7 +19,6 @@ Como omitir generalidade e fingir especifidade?
 - Benchmarks reproduzíveis
 - Explicação porque foi escolhido determinadas tecnologias
 - Alguma forma de conseguir certificado de inglês gratuito
-- Um portífolio pessoal seria bom, duvido que os recrutadores do RH olhem o github
 - Botar curriculo no github no linkeding na opção de vagas/preferencia
 - Fazer algum post tecnico com ia
 - Me tornar sociavel no linkeding
@@ -30,10 +31,8 @@ Como omitir generalidade e fingir especifidade?
 - Me preparar tecnicamente para entrevistas de determinada aárea 
 - Falar no sobre do linkeding se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
 - Melhorar qualidade dos projetos, implementar CI/CD, documentação
-- Fazer site de portifólio 
 - Atualizar currículo lattes com eventos, bolsas e programas
 - Entrar em contato com recrutadores da área 
-- **Configurar alertas de vagas**
 - **Participar de comunidades técnicas**
 - Registrar ADRs
 - Ensaiar uma apresentação proficional curta, story telling
@@ -43,11 +42,8 @@ Como omitir generalidade e fingir especifidade?
 - Preparar histórias tecnicas reais - bugs complexos, decisões difíceis, conflitos, otimizações e aprendizados.
 - Definir o mínimo da remuneração
 - Botar currículo em inglês
-- Botar portifólio site em inglês
-- Comprar domínio próprio
 - **Conseguir usuários reais para pelo menos um projeto.** Uma aplicação em uso demonstra manutenção, requisitos e feedback.
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
-- Botar certificados da IBM e SBSS no linkedin
 
 
 # Rota 2: Estágio
