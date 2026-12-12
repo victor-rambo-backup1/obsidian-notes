@@ -2,7 +2,6 @@
 Ser aceito numa vaga é contar uma história coesa, queremos demonstrar especialidade e não generalidade.
 
 Como omitir generalidade e fingir especifidade?
-- Adaptar linkeding dinamicamente 
 - Fazer varios subpáginas de portifolio que parecem o meu portiofilio oficial
 - Deixar experiencias mais relacionados a área no geral, tp não so fastapi mas programou api com fastApi
 - Dar cara aos projetos, fazer um front, deixar mais visual
@@ -41,7 +40,6 @@ Como omitir generalidade e fingir especifidade?
 - Definir o mínimo da remuneração
 - Botar currículo em inglês
 - Botar portifólio site em inglês
-- Botar linkedin em inglês
 - Comprar domínio próprio
 - **Conseguir usuários reais para pelo menos um projeto.** Uma aplicação em uso demonstra manutenção, requisitos e feedback.
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
