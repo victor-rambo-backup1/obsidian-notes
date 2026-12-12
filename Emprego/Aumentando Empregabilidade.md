@@ -34,6 +34,7 @@
 - Definir o mínimo da remuneração
 - Me preparar tecnicamente para entrevistas de determinada área 
 - Ensaiar uma apresentação proficional curta, story telling
+- Práticar fala em inglês
 
 
 ### Currículo 
@@ -45,7 +46,6 @@
 - Fazer um sistema de candidaturas, deixar rastreável, ver oq deu certo e oq não deu certo
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
 - Botar currículo em inglês
-
 
 
 # Rota 3: Freelance
