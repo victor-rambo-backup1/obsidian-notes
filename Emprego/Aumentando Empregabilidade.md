@@ -5,42 +5,47 @@
 - Comprar domínio próprio com meu nome
 
 
-Ser aceito numa vaga é contar uma história coesa, queremos demonstrar especialidade e não generalidade.
-
-Como omitir generalidade e fingir especifidade?
-
+### Linkedin
 - Deixar experiencias mais relacionados a área no geral, tp não so fastapi mas programou api com fastApi
+- Fazer algum post tecnico com ia
+- Me tornar sociavel no linkeding
+
+
+# Projetos
 - Dar cara aos projetos, fazer um front, deixar mais visual
 - Fazer documentação de tudo 
 - Fazer UML, Diagrama de componentes e diagrama de sequencia geral
 - Disponibilizar via github e pelo site de forma mais interativa
-- Fazer github e portifólio mais em formato de pitch
 - Logs estruturados, métricas, rastreamento 
 - Benchmarks reproduzíveis
 - Explicação porque foi escolhido determinadas tecnologias
+- Implementar CI/CD
+- Registrar ADRs
+- Fazer demonstrações com gifs e videos
+
+### Entrevista
+- Preparar histórias tecnicas reais - bugs complexos, decisões difíceis, conflitos, otimizações e aprendizados.
+- Definir o mínimo da remuneração
+
+
+### Currículo 
+
+
+
+- Fazer github e portifólio mais em formato de pitch
 - Alguma forma de conseguir certificado de inglês gratuito
-- Botar curriculo no github no linkeding na opção de vagas/preferencia
-- Fazer algum post tecnico com ia
-- Me tornar sociavel no linkeding
 - Contribuir em projetos open source
-- Fazer um blog, produzir artigos tecnicos
 - Se inscrever em bancos de talentos e processos seletivos de empresas
 - Fazer lista de empresas boas
 - Montar varios curriculos para cada área
 - Fazer um sistema de candidaturas, deixar rastreável, ver oq deu certo e oq não deu certo
 - Me preparar tecnicamente para entrevistas de determinada aárea 
 - Falar no sobre do linkeding se aceito vagas em qual modalidade, sou de onde, procuro quais vagas
-- Melhorar qualidade dos projetos, implementar CI/CD, documentação
 - Atualizar currículo lattes com eventos, bolsas e programas
 - Entrar em contato com recrutadores da área 
 - **Participar de comunidades técnicas**
-- Registrar ADRs
 - Ensaiar uma apresentação proficional curta, story telling
 - Aprender e usar docker
-- Documentar bem todos os projetos
-- Fazer demonstrações com gifs e videos
-- Preparar histórias tecnicas reais - bugs complexos, decisões difíceis, conflitos, otimizações e aprendizados.
-- Definir o mínimo da remuneração
 - Botar currículo em inglês
 - **Conseguir usuários reais para pelo menos um projeto.** Uma aplicação em uso demonstra manutenção, requisitos e feedback.
 - **Criar um banco de evidências profissionais.** Guardar resultados, tecnologias utilizadas, problemas resolvidos e histórias verdadeiras para montar currículos especializados rapidamente.
